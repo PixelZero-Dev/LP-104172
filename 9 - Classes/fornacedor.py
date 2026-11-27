@@ -25,3 +25,4 @@ for cliente in lista_clientes:
     print(f'E-mail: {cliente.email}')
     print(f'Telefone: {cliente.telefone}')
     print(f'Endereço: {cliente.endereco}')
+    print('-' *40)
