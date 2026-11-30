@@ -25,7 +25,7 @@ def salvar_cliente():
         print('Algum dado informado não está correto, tente novamente!')
 
     with open(ARQUIVO, 'a') as arquivo_clientes:
-        arquivo_clientes.write(f'{cadastrar.nome}, {cadastrar.email}, {cadastrar.telefone}')
+        arquivo_clientes.write(f'{cadastrar.nome}, {cadastrar.email}, {cadastrar.telefone}\n')
     print('CLiente cadastrado com sucesso! ')
 # FUNÇÃO PARA ACESSAR OS DADOS DE TODOS OS CLIENTES NO ARQUIVO GESTÃO_CLIENTES.CSV
 def mostrar_todos_clientes():
