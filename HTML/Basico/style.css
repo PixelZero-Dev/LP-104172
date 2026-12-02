@@ -1,0 +1,19 @@
+/* ZERAR CONFIGURAÇÃO DO NAVEGADOR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial';
+    font-size: 24px;
+}
+
+h1 {
+    color: rgb(16, 211, 114);
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+
+}
